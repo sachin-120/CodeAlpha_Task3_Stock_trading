@@ -1,14 +1,13 @@
 package platform;
 
+import java.util.List;
+import java.util.Map;
+import java.util.Scanner;
 import platform.model.Stock;
 import platform.model.Transaction;
 import platform.model.User;
 import platform.service.MarketService;
 import platform.service.StorageService;
-
-import java.util.List;
-import java.util.Map;
-import java.util.Scanner;
 
 /**
  * Main application class that runs the command-line interface for the Stock Trading Platform.
